@@ -1,6 +1,6 @@
 {
-  "version": "7.1",
-  "versionCode": 71,
-  "zipUrl": "https://github.com/egor-white/zaprett/releases/download/7.1.0/zaprett-hosts.zip",
+  "version": "7.2",
+  "versionCode": 72,
+  "zipUrl": "https://github.com/egor-white/zaprett/releases/download/7.2.0/zaprett-hosts.zip",
   "changelog": "https://raw.githubusercontent.com/egor-white/zaprett/refs/heads/main/changelog.md"
 }
